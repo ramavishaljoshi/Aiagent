@@ -1,0 +1,20 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+python-dotenv
+pydantic
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+requests
+
+# LLM Support
+openai
+anthropic
+langchain
+langchain-openai
+langchain-community
+
+# Utilities
+numpy
+pandas

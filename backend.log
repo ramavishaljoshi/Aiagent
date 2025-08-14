@@ -1,0 +1,58 @@
+INFO:     Will watch for changes in these directories: ['/Users/akhileshsharma/Desktop/Project/UpworkW/backend']
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [37670] using WatchFiles
+/Users/akhileshsharma/Desktop/Project/UpworkW/backend/venv/lib/python3.9/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+/Users/akhileshsharma/Desktop/Project/UpworkW/backend/venv/lib/python3.9/site-packages/langchain/llms/__init__.py:549: LangChainDeprecationWarning: Importing LLMs from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.llms import OpenAI`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  warnings.warn(
+/Users/akhileshsharma/Desktop/Project/UpworkW/backend/venv/lib/python3.9/site-packages/langchain/llms/__init__.py:549: LangChainDeprecationWarning: Importing LLMs from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.llms import OpenAI`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  warnings.warn(
+/Users/akhileshsharma/Desktop/Project/UpworkW/backend/venv/lib/python3.9/site-packages/langchain/chat_models/__init__.py:33: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.chat_models import ChatOpenAI`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  warnings.warn(
+/Users/akhileshsharma/Desktop/Project/UpworkW/backend/venv/lib/python3.9/site-packages/langchain/chat_models/__init__.py:33: LangChainDeprecationWarning: Importing chat models from langchain is deprecated. Importing from langchain will no longer be supported as of langchain==0.2.0. Please import from langchain-community instead:
+
+`from langchain_community.chat_models import ChatOpenAI`.
+
+To install langchain-community run `pip install -U langchain-community`.
+  warnings.warn(
+INFO:     Started server process [37673]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+✅ Database initialized
+✅ Upwork Proposal Agent API started
+INFO:     127.0.0.1:59734 - "OPTIONS /api/auth/login HTTP/1.1" 200 OK
+(trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/Users/akhileshsharma/Desktop/Project/UpworkW/backend/venv/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+INFO:     127.0.0.1:59734 - "POST /api/auth/login HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59734 - "OPTIONS /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59734 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59734 - "GET /api/users/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59746 - "OPTIONS /api/conversation/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59747 - "OPTIONS /api/llm/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59749 - "OPTIONS /api/conversation/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59750 - "OPTIONS /api/llm/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59752 - "GET /api/llm/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59752 - "GET /api/llm/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59746 - "POST /api/conversation/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59747 - "POST /api/conversation/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59746 - "GET /api/llm/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59746 - "GET /api/llm/models HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59752 - "POST /api/conversation/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59747 - "POST /api/conversation/start HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59780 - "OPTIONS /api/conversation/d5b782d1-5ab3-4e2f-8f19-ea542cb26c6f/message HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59780 - "POST /api/conversation/d5b782d1-5ab3-4e2f-8f19-ea542cb26c6f/message HTTP/1.1" 200 OK
